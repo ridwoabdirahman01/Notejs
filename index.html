@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+       <!-- note app  -->
+       <div class="container">
+        <header> 
+        <h1>📒 Note App</h1>
+    </header>
+    <main>
+         
+        <section class="search">
+
+           <div class="search-container">
+                         <input type="text" id="search-input" placeholder=" 🔍 Search notes...">
+           </div>
+           
+        </section>
+        <div class="line">
+            <h1></h1>
+        </div>
+        <section class="NoteTitle">
+            <h2>Note Title</h2>
+    <input type="text" id="note-input" placeholder=" Note Title"><br>
+    <input type="text" id ="note-content" placeholder=" Note Content"> <br>
+    <button>Create Note</button>
+
+        </section>
+
+        
+           <section class="meeting">
+
+  <!-- temp note (hidden) -->
+  <div class="meetingNote template" style="display:none;">
+    <div class="info">
+      <h2 class="note-title"></h2>
+      <p class="note-content"></p>
+    </div>
+
+    <div class="boxs">
+      <div class="btn">
+        <button class="btn_Edit">📝 Edit</button>
+        <button class="btn_del">🪣 Delete</button>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+         
+    </main>
+ 
+       </div>  
+      
+<script src="noteFile.js"></script>
+
+
+ </body>
+</html>
